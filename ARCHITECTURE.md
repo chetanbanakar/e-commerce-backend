@@ -942,12 +942,6 @@ MySQL Database
 Cloudinary (file storage)
 ```
 
-### Render Deployment
-- Deployed at: https://ecommerce-backend-w8mg.onrender.com
-- Server: Render free tier (auto-spins down after 15 min inactivity)
-- Database: PostgreSQL managed by Render
-- Environment: Production profile with all credentials
-
 ### Docker Support
 ```dockerfile
 # Multi-stage build

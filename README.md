@@ -1160,15 +1160,6 @@ This project demonstrates:
 
 ## 🚀 Deployment
 
-### Render (Live)
-The application is deployed and running at: [https://ecommerce-backend-w8mg.onrender.com](https://ecommerce-backend-w8mg.onrender.com)
-
-**Free tier details:**
-- Auto spins down after 15 minutes of inactivity
-- MySQL database included
-- Environment variables configured
-- Custom domain support
-
 See [ARCHITECTURE.md](ARCHITECTURE.md) for detailed deployment options.
 
 ---

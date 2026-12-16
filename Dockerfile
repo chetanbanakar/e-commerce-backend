@@ -1,5 +1,5 @@
 # ============================================================================
-# Multi-stage Dockerfile for GubbiShopping - Optimized for Render
+# Multi-stage Dockerfile for E-Commerce Backend
 # Stage 1: Build the application
 # Stage 2: Run the application with minimal image size
 # ============================================================================
@@ -30,7 +30,7 @@ WORKDIR /app
 # Copy the built JAR from the builder stage
 COPY --from=builder /build/target/*.jar app.jar
 
-# Expose port (Render will set PORT env variable)
+# Expose port (set PORT env variable)
 
 # Run the application
 # Set reasonable JVM options for containerized environment
