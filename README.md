@@ -1158,11 +1158,6 @@ This project demonstrates:
 
 ---
 
-## 🚀 Deployment
-
-
----
-
 ## 🤝 Development Workflow
 
 1. **Domain Design:** Identify entities and business rules
