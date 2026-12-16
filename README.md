@@ -9,10 +9,9 @@ A production-ready, **modular monolithic** e-commerce backend built with **Sprin
 **Chetan Banakar**  
 **Backend Developer** | Java | Spring Boot | Spring Security
 
-📧 Email: [Your Email]  
-🔗 GitHub: [https://github.com/yourusername](https://github.com/yourusername)  
-📦 Project Repository: [https://github.com/yourusername/ecommerce-backend](https://github.com/yourusername/ecommerce-backend)  
-🌐 Project Live Demo: [https://ecommerce-backend-w8mg.onrender.com](https://ecommerce-backend-w8mg.onrender.com)
+📧 Email: chetanb2517@gmail.com  
+🔗 GitHub: [https://github.com/chetanbanakar](https://github.com/chetanbanakar)  
+📦 Project Repository: [https://github.com/chetanbanakar/e-commerce-backend](https://github.com/chetanbanakar/e-commerce-backend)
 
 Note: The application may take a few seconds to start 
 
@@ -66,7 +65,7 @@ GubbiShopping is a fully functional e-commerce platform with 11+ modular compone
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/ecommerce-backend.git
+git clone https://github.com/chetanbanakar/ecommerce-backend.git
 cd ecommerce-backend
 
 # Configure environment variables (.env or system env)
