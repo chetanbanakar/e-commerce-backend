@@ -1,5 +1,5 @@
 # ============================================================================
-# Multi-stage Dockerfile for E-Commerce Backend
+# Multi-stage Dockerfile for GubbiShopping E-Commerce Backend
 # Stage 1: Build the application
 # Stage 2: Run the application with minimal image size
 # ============================================================================

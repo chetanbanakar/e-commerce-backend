@@ -1160,7 +1160,6 @@ This project demonstrates:
 
 ## 🚀 Deployment
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for detailed deployment options.
 
 ---
 
